@@ -1,0 +1,1 @@
+{"name": "La Sobremesa", "short_name": "La Sobremesa", "start_url": "/lasobremesa/jugar/", "scope": "/lasobremesa/jugar/", "display": "standalone", "background_color": "#7A4822", "theme_color": "#7A4822", "lang": "es", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
