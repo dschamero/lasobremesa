@@ -1,6 +1,6 @@
 # La Sobremesa
 
-Juego de cartas con baraja española para jugar con amigos, sin dinero real.
+Juego de cartas con baraja española para jugar con amigos.
 
 Esta es la web pública del juego:
 - [Política de privacidad](https://dschamero.github.io/lasobremesa/privacidad.html)
